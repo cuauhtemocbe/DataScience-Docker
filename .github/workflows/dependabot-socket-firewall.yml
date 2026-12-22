@@ -42,7 +42,7 @@ jobs:
           # sin esto los bumps de ruff/pytest/mypy (la mayoría de los PRs) no pasarían por sfw.
           poetry export -f requirements.txt --without-hashes --with dev -o /tmp/req.txt
 
-      - uses: SocketDev/action@ba6de6cc0565af1f42295590380973573297e31f # v1.3.2
+      - uses: SocketDev/action@9ba0dc64cc8718a5e775c1cbcad779f4788bf6a6 # v1.4.0
         with:
           mode: firewall-free
 
